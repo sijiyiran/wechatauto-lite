@@ -3,7 +3,7 @@
   "min_version": "5.2",
   "notes": "修复了发送消息时偶尔卡住几十秒、期间控制面板显示异常的问题；优化了回复风格，减少偶尔出现的语句不通顺；修复了情绪状态偶尔在不同会话之间串味的问题。\n\n使用提示：每次打开微信后，请手动点开一张聊天里的图片（双击看大图）加载图片解密密钥，否则机器人看不到图片内容。",
   "setup_url": "https://github.com/sijiyiran/wechatauto-lite/releases/download/v5.2/WeChatAutoReply-Setup-5.2.exe",
-  "setup_sha256": "5bbb00b44e8a49f1eb83ed8ea622f81bf2af03b5609dffeb44af9fe26cf3a4a6",
-  "setup_size": 67199307,
+  "setup_sha256": "f91733757b18492748207330c3d8b606b2a9f5bf8ec978c39d2f9b8b56636c4f",
+  "setup_size": 90349226,
   "released_at": "2026-11-29"
 }
